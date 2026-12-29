@@ -52,7 +52,6 @@ pkgbase = systemd-selinux
 	makedepends = python-pyelftools
 	makedepends = libpwquality
 	makedepends = qrencode
-	makedepends = lib32-gcc-libs
 	makedepends = python-pefile
 	makedepends = linux-headers
 	makedepends = rust
@@ -101,6 +100,7 @@ pkgbase = systemd-selinux
 	sha512sums = a50d202a9c2e91a4450b45c227b295e1840cc99a5e545715d69c8af789ea3dd95a03a30f050d52855cabdc9183d4688c1b534eaa755ebe93616f9d192a855ee3
 	sha512sums = 825b9dd0167c072ba62cabe0677e7cd20f2b4b850328022540f122689d8b25315005fa98ce867cf6e7460b2b26df16b88bb3b5c9ebf721746dce4e2271af7b97
 	sha512sums = 717d93fb29034398394b68510f53da8d599cb68accf1cb92baee158fca1fde3fa5a1f698d35f81661b22c7acec6da34422b852e29dbc731b296a0884ffb6fcb0
+	makedepends_x86_64 = lib32-gcc-libs
 
 pkgname = systemd-selinux
 	pkgdesc = system and service manager with SELinux support
