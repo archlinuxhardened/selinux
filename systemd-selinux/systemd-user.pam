@@ -2,13 +2,18 @@
 
 account    include    system-login
 
+# https://github.com/systemd/systemd/commit/34e5f14c3496097c4157a5ed8a13ed4c4b1c48a9
+auth       required   pam_rootok.so
+#
 # pam_selinux.so close should be the first session rule
 session    required   pam_selinux.so close
+
 session    required   pam_loginuid.so
 session    optional   pam_keyinit.so       force revoke
 session    include    system-auth
-# pam_selinux.so open should only be followed by sessions to be executed in the user context
+# pam_selinux.so open should only be followed by sessions to be executed in the usercontext
 session    required   pam_selinux.so open
 session    optional   pam_umask.so
 session    optional   pam_systemd.so
 session    required   pam_env.so
+
